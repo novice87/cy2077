@@ -1,0 +1,7 @@
+*.md filter=git-crypt diff=git-crypt
+*.png filter=git-crypt diff=git-crypt
+*.jpg filter=git-crypt diff=git-crypt
+*.jpeg filter=git-crypt diff=git-crypt
+
+# 保证 .gitattributes 本身不被加密
+.gitattributes !filter !diff
